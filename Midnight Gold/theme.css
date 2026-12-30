@@ -1,0 +1,25 @@
+/* Light mode */
+.theme-light {
+  --background-primary: #F7F7F2;
+  --background-secondary: #F4E7D6;
+  --text-normal: #0A2342;
+  --text-muted: #1C3F72;
+  --interactive-accent: #0C3362;
+  --text-accent: #0C3362;
+}
+
+/* Dark mode */
+.theme-dark {
+  --background-primary: #0A2342;
+  --background-secondary: #1C3F72;
+  --text-normal: #F4E7D6;
+  --text-muted: #C3D3E0;
+  --interactive-accent: #E0B03B;
+  --text-accent: #E0B03B;
+}
+
+/* Serif headings, as in the mockup */
+h1, h2, h3 {
+  font-family: Georgia, 'Cormorant Garamond', serif;
+  font-weight: 400;
+}
